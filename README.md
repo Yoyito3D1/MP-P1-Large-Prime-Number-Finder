@@ -1,40 +1,28 @@
-# 🔍 Projecte de Cerca de Nombres Primers Grans
+# 🔍 Large Prime Number Finder (Java)
 
-Aquest projecte en Java permet calcular **el nombre primer més gran menor o igual a un valor donat**, llegint valors des d’un fitxer d’entrada i escrivint els resultats en un fitxer `.csv`.
+This Java project calculates the largest prime number less than or equal to a given value, reading input values from a file and writing results to a `.csv` output file.
 
----
+## 📦 Project Content
+### 🧮 Main Classes
+- **Primer.java**: Contains methods to check if a number is prime and to find the largest prime less than or equal to a given number, supporting both `long` and `BigInteger`.
+- **UsaPrimer.java**: Main program that reads values from an input file (`FitEntrada.txt`), calculates primes, and saves results with execution times to an output `.csv` file.
 
-## 📦 Contingut del projecte
+## 🚀 How It Works
+1. 👤 The user specifies how many lines to read from `FitEntrada.txt` (maximum 15).
+2. 📖 The program reads the values and determines if they should be processed as `long` or `BigInteger`.
+3. 🔎 The largest prime number is calculated for each value.
+4. ⏱️ Execution time is measured for each calculation.
+5. 💾 A `.csv` file is generated with the following information: original value, largest prime found, and execution time in milliseconds.
 
-🧮 **Classes principals:**
-
-- `Primer.java`: Conté els mètodes per detectar si un número és primer i buscar el primer més gran a un valor donat, tant per `long` com per `BigInteger`.
-- `UsaPrimer.java`: Programa principal que llegeix els valors d’un fitxer (`FitEntrada.txt`), aplica la cerca de primers i desa els resultats i el temps emprat en un fitxer de sortida.
-
----
-
-## 🚀 Com funciona
-
-1. 👤 L'usuari introdueix quantes línies vol llegir del fitxer `FitEntrada.txt` (màxim 15).
-2. 📖 El programa llegeix aquests valors i detecta si han de ser tractats com `long` o com `BigInteger`.
-3. 🔎 Es calcula el **primer més gran** per cada valor.
-4. ⏱️ Es mesura el temps d’execució per a cada càlcul.
-5. 💾 Es genera un fitxer `.csv` amb el resultat:
-   - Valor original
-   - Primer més gran trobat
-   - Temps emprat (en mil·lisegons)
-
----
-
-## 📂 Exemple de fitxer `.csv` generat
-
-```csv
-Valor; Primer; Temps
-100000000000003; 99999999999989; 3.402 ms
-987654321987654321; 987654321987654319; 12.784 ms
+## 📂 Example `.csv` Output
+Value; Prime; Time  
+100000000000003; 99999999999989; 3.402 ms  
+987654321987654321; 987654321987654319; 12.784 ms  
 ...
 
-🛠️ Requisits
-JDK 8 o superior
+## 🛠️ Requirements
+- JDK 8 or higher
+- `FitEntrada.txt` file with up to 15 numeric lines
 
-Fitxer FitEntrada.txt amb un màxim de 15 línies numèriques
+## 📝 About
+🧮 This project demonstrates efficient prime number calculations for large numbers in Java. It’s ideal for learning about `BigInteger` operations, performance measurement, and file input/output handling.
